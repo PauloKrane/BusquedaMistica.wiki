@@ -1,0 +1,37 @@
+**# "Búsqueda Mística"**
+
+**## 2. Descripción General:**
+El jugador asumirá el papel de un aventurero que explora diversos escenarios en busca de objetos mágicos, enfrentando desafíos y combatiendo enemigos para avanzar de nivel. Cada nivel se desarrollará en un entorno único, como un bosque encantado, una cueva subterránea, una montaña helada, un desierto abrasador y un templo de fuego. El objetivo principal en cada nivel será encontrar un objeto oculto y resolver un acertijo que permitirá al jugador progresar al siguiente escenario.Para añadir emoción a la aventura, cada entorno contará con obstáculos y enemigos que pondrán a prueba las habilidades del jugador, haciendo que la experiencia sea más dinámica y desafiante.
+
+**## 3. Características del Juego:**
+* Niveles: 5 niveles con escenarios únicos.
+* Objetivo por nivel: Encontrar el objeto oculto y resolver acertijo.
+* Obstáculos: Enemigos simples que se mueven y siguen patrones, trampas, y puzzles.
+* Gráficos: 2D estilo retro, creados en Adobe Illustrator.
+* Sonido: Opcionalmente, puedes añadir efectos de sonido para acciones como recoger objetos, moverse, y vencer enemigos.
+**## 4. Tecnologías a Usar:**
+* Python: Usar Pygame para crear el juego.
+* GitHub: Gestión del código fuente con un repositorio para el control de versiones y colaboración.
+* Adobe Illustrator: Crear los personajes, objetos y escenarios del juego en formato vectorial.
+
+**## 5. Desarrollo del Proyecto:**
+> A. Nivel 1: Bosque Encantado
+> Descripción: El jugador debe buscar un amuleto mágico en un bosque lleno de árboles, plantas, y algunos enemigos sencillos (como criaturas del bosque).
+> Obstáculo: Puentes rotos y criaturas pequeñas que persiguen al jugador.
+> Objetivo: Encontrar el amuleto escondido bajo un árbol y  buscar pistas para resolver acertijo.
+> B. Nivel 2: Cueva Subterránea
+> Descripción: En una cueva oscura, el jugador debe encontrar una gema brillante.
+> Obstáculo: Trampas de rocas que caen y enemigos voladores.
+> Objetivo: Recuperar la gema, encontrar la salida secreta en la cueva y resolver acertijo.
+> C. Nivel 3: Montaña Helada
+> Descripción: En la cima de una montaña nevada, el jugador busca una llave de hielo.
+> Obstáculo: Suelo resbaladizo y ventiscas que empujan al jugador hacia trampas.
+> Objetivo: Obtener la llave , abrir el portal helado hacia el siguiente nivel y  buscar pistas para resolver acertijo.
+> D. Nivel 4: Desierto Abrasador
+> Descripción: Un desierto árido con pirámides y tumbas misteriosas.
+> Obstáculo: Arenas movedizas y escarabajos gigantes.
+> Objetivo: Encontrar un escarabajo dorado que permite abrir la puerta hacia el último nivel.
+> E. Nivel 5: Templo del Fuego
+> Descripción: Un templo antiguo lleno de lava y enemigos poderosos.
+> Obstáculo: Lava que sube y baja, enemigos de fuego y acertijos.
+> Objetivo: Encontrar la reliquia de fuego y escapar del templo.
