@@ -34,5 +34,5 @@ El jugador asumirá el papel de un aventurero que explora diversos escenarios en
 * > Objetivo: Encontrar un escarabajo dorado y resolver acertijo que permite abrir la puerta hacia el último nivel.
 * > E. Nivel 5: Templo del Fuego
 * > Descripción: Un templo antiguo lleno de lava y enemigos poderosos.
-* > Obstáculo: Lava que sube y baja, enemigos de fuego y acertijos.
-* > Objetivo: Encontrar la reliquia de fuego y escapar del templo.
+* > Obstáculo: Lava que sube y baja y enemigos de fuego.
+* > Objetivo: Encontrar la reliquia de fuego y resolver acertijo para desbloquear la salida y escapar del templo.
