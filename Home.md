@@ -2,7 +2,7 @@
 
 **## 2. Descripción General:**
 
-El jugador asumirá el papel de un aventurero que explora diversos escenarios en busca de objetos mágicos, enfrentando desafíos y combatiendo enemigos para avanzar de nivel. Cada nivel se desarrollará en un entorno único, como un bosque encantado, una cueva subterránea, una montaña helada, un desierto abrasador y un templo de fuego. El objetivo principal en cada nivel será encontrar un objeto oculto y resolver un acertijo que permitirá al jugador progresar al siguiente escenario.Para añadir emoción a la aventura, cada entorno contará con obstáculos y enemigos que pondrán a prueba las habilidades del jugador, haciendo que la experiencia sea más dinámica y desafiante.
+El jugador asumirá el papel de un aventurero que explora diversos escenarios en busca de objetos mágicos, enfrentando desafíos y combatiendo enemigos para avanzar de nivel. Cada nivel se desarrollará en un entorno único (bosque encantado, cueva subterránea, montaña helada, desierto abrasador y templo de fuego). El objetivo principal en cada nivel será encontrar un objeto oculto y resolver un acertijo que permitirá al jugador progresar al siguiente nivel. Cada entorno contará con obstáculos y enemigos que pondrán a prueba las habilidades del jugador, haciendo que la experiencia sea más dinámica y desafiante.
 
 **## 3. Características del Juego:**
 * Menu principal: Temática aventura.
