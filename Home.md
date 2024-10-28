@@ -19,9 +19,8 @@ El jugador asumirá el papel de un aventurero que explora diversos escenarios en
 
 **## 5. Desarrollo del Proyecto:**
 * Menu principal:
-* > Fondo: Temática aventura del juego (árboles del bosque, rocas de la cueva, nieve de la montaña).
-* > Logo del Juego: "Búsqueda Mística", tipografía que sugiera aventura y magia.
-* > Botones: Forma rectangular, bordes brillantes y efecto de "hover" (cambio de color al pasar el ratón por encima).
+* > Descripción: Simple de usar que refleje el estilo y la temática del juego. 
+
 *  Nivel 1: Bosque Encantado
 * > Descripción: El jugador debe buscar un amuleto mágico en un bosque lleno de árboles, plantas, y algunos enemigos sencillos (como criaturas del bosque).
 * > Obstáculo: Puentes rotos y criaturas pequeñas que persiguen al jugador.
