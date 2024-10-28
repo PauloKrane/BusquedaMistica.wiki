@@ -1,12 +1,20 @@
-# Elementos del Menú
+# Diseño de menu:
 
-## Título del Juego:
+* > Fondo: Temática aventura del juego (árboles del bosque, rocas de la cueva, nieve de la montaña).
+* > Titulo del Juego: "Búsqueda Mística", tipografía (Adobe Fonts - Lust Script - Gotica - Jaf herb), fuente 40
+* > Botones: Forma rectangular, bordes brillantes y efecto de "hover" (cambio de color al pasar el ratón por encima).
 
-* Posicionado en la parte superior y al centro del menú.
-* Fuente 40.
-* Tipografía (Adobe Fonts - Lust Script - Gotica - Jaf herb)
+## Ubicacion de elementos:
 
-# Botones de Opciones:
+### Título: 
+
+*Parte superior central de la pantalla.
+
+### Botones de Opciones:
+
+* Lista vertical hacia el centro de la pantalla.
+
+## Botones de Opciones:
 
 * Jugar: Inicia el juego desde el primer nivel.
 * Continuar: Opción para cargar una partida guardada.
