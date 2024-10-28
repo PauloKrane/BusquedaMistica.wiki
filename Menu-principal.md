@@ -21,3 +21,17 @@
 * Créditos: Mostrar a los creadores del juego.
 * Salir: Cerrar el juego.
 
+## Layout:
+--------------------------------------------
+|                                          |
+|                                          |
+|           BUSQUEDA MITICA                |
+|                                          |
+|                                          |
+|            [ JUGAR ]                     |
+|            [ CONTINUAR ]                 |
+|            [ CRÉDITOS ]                  |
+|            [ SALIR ]                     |
+|                                          |
+|                                          |
+--------------------------------------------
