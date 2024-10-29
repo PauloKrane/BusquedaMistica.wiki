@@ -10,23 +10,23 @@
 
 ### Título: 
 
-*Parte superior central de la pantalla.
+* > Parte superior central de la pantalla.
 
 ### Botones de Opciones:
 
-* Lista vertical hacia el centro de la pantalla.
+* > Lista vertical hacia el centro de la pantalla.
 
 ## Botones de Opciones:
 
-* Jugar: Inicia el juego desde el primer nivel.
-* Continuar: Opción para cargar una partida guardada.
-* Créditos: Mostrar a los creadores del juego.
-* Salir: Cerrar el juego.
+* > Jugar: Inicia el juego desde el primer nivel.
+* > Continuar: Opción para cargar una partida guardada.
+* > Créditos: Mostrar a los creadores del juego.
+* > Salir: Cerrar el juego.
 
 ## Layout:
 
 *  BUSQUEDA MITICA
-*   [   JUGAR   ]  
-*   [ CONTINUAR ]
-*   [ CRÉDITOS  ] 
-*   [   SALIR   ] 
+* > [   JUGAR   ]  
+* > [ CONTINUAR ]
+* > [ CRÉDITOS  ] 
+* > [   SALIR   ] 
