@@ -1,3 +1,5 @@
+
+***
 # Diseño de menu:
 
 * > Fondo: Temática aventura del juego (árboles del bosque, rocas de la cueva, nieve de la montaña).
@@ -22,16 +24,11 @@
 * Salir: Cerrar el juego.
 
 ## Layout:
-* > --------------------------------------------
-* > |                                          |
-* > |                                          |
-* > |           BUSQUEDA MITICA                |
-* > |                                          |
-* > |                                          |
-* > |            [ JUGAR ]                     |
-* > |            [ CONTINUAR ]                 |
-* > |            [ CRÉDITOS ]                  |
-* > |            [ SALIR ]                     |
-* > |                                          |
-* > |                                          |
-* > --------------------------------------------
+* > ----------------------
+* > |  BUSQUEDA MITICA   |
+* > |                    |
+* > |    [   JUGAR   ]   |
+* > |    [ CONTINUAR ]   |
+* > |    [ CRÉDITOS  ]   |
+* > |    [   SALIR   ]   |
+* > ----------------------
