@@ -24,11 +24,9 @@
 * Salir: Cerrar el juego.
 
 ## Layout:
-* > ----------------------
-* > |  BUSQUEDA MITICA   |
-* > |                    |
-* > |    [   JUGAR   ]   |
-* > |    [ CONTINUAR ]   |
-* > |    [ CRÉDITOS  ]   |
-* > |    [   SALIR   ]   |
-* > ----------------------
+
+*  BUSQUEDA MITICA
+*   [   JUGAR   ]  
+*   [ CONTINUAR ]
+*   [ CRÉDITOS  ] 
+*   [   SALIR   ] 
